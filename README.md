@@ -1,5 +1,16 @@
 # web-hid
 
+## 开发
+1.安装依赖
+```
+npm i
+```
+2.启动项目
+```
+npm start
+```
+
+
 ## 参考文档
 
 1. https://developer.mozilla.org/zh-CN/docs/Web/API/WebHID_API 
