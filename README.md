@@ -3,7 +3,8 @@
 ## 参考文档
 
 1. https://developer.mozilla.org/zh-CN/docs/Web/API/WebHID_API 
-2. 
+2. https://cn.vuejs.org/guide/components/provide-inject.html
+3. https://router.vuejs.org/zh/guide/advanced/meta.html
 
 
 
