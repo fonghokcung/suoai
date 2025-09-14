@@ -1,11 +1,10 @@
 <script setup lang="ts">
-import AllDevices from './components/AllDevices.vue'
-import HIDInputReport from './components/HIDInputReport.vue'
+import Nav from './components/Nav.vue';
 </script>
 
 <template>
-  <AllDevices />
-  <HIDInputReport />
+  <RouterView />
+  <Nav></Nav>
 </template>
 
 <style scoped>
